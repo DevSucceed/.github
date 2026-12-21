@@ -48,7 +48,7 @@
 - [ ] 为个人 GitHub 账号开启 **两步验证（2FA）** 并配置本地 SSH Key / `gh` CLI
 - [ ] 核对本地 Git 提交身份（`user.name` / `user.email`）与组织成员信息一致
 - [ ] 阅读组织级 [CONTRIBUTING.md](https://github.com/DevSucceed/.github/blob/main/CONTRIBUTING.md) 与 [SECURITY.md](https://github.com/DevSucceed/.github/blob/main/SECURITY.md)
-- [ ] 加入对应职能小组（Teams），认领所负责仓库的 `CODEOWNERS` 维护职责
+- [ ] 接受组织邀请并确认内部协作仓统一写权限（7 人同频同权 · 不直推 `main`）
 
 ### 2. 仓库可见性与数据红线 · Visibility & Security
 - **`Public` 公开仓库**：对外开源的工具链、Skills、参考案例、教程、评测脚本与社区共创项目。
