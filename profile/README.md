@@ -31,6 +31,8 @@
 
 ## 核心建设方向 · Core Infra & Pillars
 
+[Skill 使用指南 · 进度草稿与 RDK 问题分流](../docs/skills/README.md) · 两份文本示例可直接保存。
+
 | 模块 Pillar | 建设重点 Focus | 典型产出 Typical Artifacts |
 | :--- | :--- | :--- |
 | **AI-Native Skills & Tooling** | 让开发任务做到 Agent 可发现、可执行、可验证 | RDK 开发/量化/外设调试 Skills、CLI 工具链、Agent Workflows |
