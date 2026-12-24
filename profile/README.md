@@ -66,6 +66,7 @@
 
 ## 相关链接 · Ecosystem Links
 
+- [RDK Skills 能力广场](https://devsucceed.github.io/rdk-skills/#catalog)
 - **地瓜机器人开发者社区**：https://developer.d-robotics.cc
 - **D-Robotics 官方主组织**：https://github.com/D-Robotics
 - **组织协作与贡献指南**：[CONTRIBUTING.md](https://github.com/DevSucceed/.github/blob/main/CONTRIBUTING.md)
