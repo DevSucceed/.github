@@ -6,7 +6,7 @@
 
 1. **严禁明文提交凭据**：不得将任何 API Key、Access Token、SSH 私钥、密码、Webhook Secret 或 `.env` 敏感配置提交到 Git 历史中。
 2. **保护私有与客户信息**：不得在公开仓库、Issue 或 PR 中暴露内部系统地址、未公开发布的硬件规格、客户私有数据或内部商业文档。
-3. **强制开启 2FA**：所有组织成员必须为 GitHub 账号启用两步验证（Two-Factor Authentication）。
+3. **两步验证（2FA）**：强烈建议为个人 GitHub 账号开启 2FA。当前组织层面由成员自愿启用。
 4. **误提交应急处理**：若不慎将敏感凭据推送到仓库，请**第一时间吊销/轮换对应凭据**，随后清理 Git 历史并通知组织管理员。
 
 ## 漏洞上报 · Reporting a Vulnerability
